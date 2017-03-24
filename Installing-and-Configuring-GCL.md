@@ -13,23 +13,23 @@ For example, on my computer, I installed GCL in `C:\GCL-ANSI`.
 You must then open the bin directory and open both `gcl.bat` and `gcl1.bat` in notepad. Copy the appropriate paths from `gcl.bat` to `gcl1.bat`.
 
 **gcl.bat**
-[image:gcl.png]
+![gcl.bat](imgs/gcl.png)
 
 **gcl1.bat (after being modified)**
-[image:gcl1.png]
+![gcl1.bat](imgs/gcl1.png)
 
 After modifying `gcl1.bat`, save your changes and proceed to Step 2.
 
 #### Step 2
 Start LispIDE.Net and select `Settings->Set Lisp Path`.
-[image:selectpath.png]
+![Select Lisp Path](imgs/selectpath.png)
 
 #### Step 3
 Browse to the `bin` directory in the GCL install folder and select `gcl1.bat`.
-[image:selectgcl1.png]
+![Select GCL Folder](imgs/selectgcl1.png)
 
 #### Step 4
 Click `Open`. The GCL REPL should now start in the `Lisp Pipe` window.
-[image:open.png]
+![Open](imgs/open.png)
 
-[image:lisppipe.png]
+![Lisp Pipe](imgs/lisppipe.png)
